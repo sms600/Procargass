@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seu Nome — Portfolio</title>
+  <meta name="description" content="Site pessoal / portfólio simples e profissional." />
+  <link rel="icon" href="data:,">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#06b6d4; --muted:#9aa4b2; --glass: rgba(255,255,255,0.03);
+      --radius:12px; font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#071124 0%, #0b1522 100%);color:#e6eef6; -webkit-font-smoothing:antialiased}
+    .container{max-width:1000px;margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,#06b6d4,#6366f1);
+      display:grid;place-items:center;font-weight:700;color:#04263a;font-size:18px;
+    }
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:var(--accent)}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;background:var(--glass);padding:26px;border-radius:18px;margin-top:18px}
+    .hero h1{margin:0;font-size:28px}
+    .hero p{margin:8px 0 0;color:var(--muted);line-height:1.6}
+    .buttons{margin-top:14px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{background:transparent;border:2px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;color:#eaf6fb;text-decoration:none;font-weight:600}
+    .btn.primary{background:linear-gradient(90deg,var(--accent),#7c3aed);border:none;box-shadow:0 6px 18px rgba(6,182,212,0.12)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:16px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px 0}
+    .muted{color:var(--muted);font-size:14px}
+    footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px;padding-bottom:28px}
+    @media (max-width:900px){
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:640px){
+      header{flex-direction:column;align-items:flex-start}
+      nav{margin-top:8px}
+      .grid{grid-template-columns:1fr}
+      .hero{padding:18px}
+      .logo{width:44px;height:44px;font-size:16px}
+    }
+    .thumb{height:140px;border-radius:8px;background:#071a28;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:600}
+    .form{display:grid;gap:10px}
+    input, textarea{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:8px;color:inherit}
+    textarea{min-height:120px;resize:vertical}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SN</div>
+        <div>
+          <div style="font-weight:700">Seu Nome</div>
+          <div style="font-size:13px;color:var(--muted)">Desenvolvedor / Designer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Sobre</a>
+        <a href="#work">Portfólio</a>
+        <a href="#contact">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero" aria-label="Apresentação">
+        <div>
+          <h1>Olá — eu sou <span style="color:var(--accent)">Seu Nome</span></h1>
+          <p>Crio sites limpos, rápidos e responsivos. Este template é um exemplo simples que você pode editar direto no GitHub (index.html).</p>
+          <div class="buttons">
+            <a class="btn primary" href="#work">Ver trabalhos</a>
+            <a class="btn" href="#contact">Fale comigo</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2025 Seu Nome. Todos os direitos reservados.
+    </footer>
+  </div>
+</body>
+</html>
